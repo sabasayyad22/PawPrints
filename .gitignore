@@ -1,0 +1,14 @@
+node_modules/
+**/node_modules/
+**/.env
+**/.env.*
+!**/.env.example
+frontend/build/
+backend/uploads/*
+!backend/uploads/.gitkeep
+!backend/uploads/medical/
+backend/uploads/medical/*
+!backend/uploads/medical/.gitkeep
+.DS_Store
+npm-debug.log*
+*.backup
